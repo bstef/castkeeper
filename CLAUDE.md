@@ -38,7 +38,7 @@ Castkeeper is a Cloudflare Worker that backs up Pocket Casts listening data (epi
 
 ## Testing
 
-Tests use `vitest` with `@cloudflare/vitest-pool-workers` to run in the Workers runtime. The test config (`vitest.config.ts`) sets up a local D1 database with migrations applied automatically. Test bindings include mock credentials (`test@example.com` / `test-password`).
+Tests use `vitest` with `@cloudflare/vitest-plugin` to run in the Workers runtime. The test config (`vitest.config.ts`) sets up a local D1 database with migrations applied automatically. Test bindings include mock credentials (`test@example.com` / `test-password`).
 
 ## Database
 
